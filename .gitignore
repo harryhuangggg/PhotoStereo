@@ -1,0 +1,17 @@
+_deps/
+models/*.onnx
+models/*.download
+build/
+outputs/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.log
+.env
+.env.*
+__pycache__/
+node_modules/
+dist/
+docs/superpowers/
